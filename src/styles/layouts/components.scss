@@ -1,0 +1,15 @@
+@use "./space" as tokens;
+@use "../document/type-scale" as typo;
+@use "../document/title";
+
+// The overview of the component pages (site.kiosk): the coverage line, then each group as a list, every component
+// with its status in words and its description.
+
+.component-overview { padding-block: clamp(1rem, 4vw, 4rem); padding-inline: clamp(1rem, 2vw, 1.5rem); }
+.component-overview h1 { margin-block: 0 tokens.$space-sm; font-size: typo.$h1; line-height: 0.9; font-weight: 900; text-transform: uppercase; --deg: 45deg; @include title.gradient-text; }
+.component-coverage { margin-block: 0 tokens.$space-lg; color: var(--c-n-80); }
+.component-overview .component-list { margin: 0; padding: 0; list-style: none; }
+.component-overview .component-list li { padding-block: tokens.$space-sm; border-block-end: 0.0625rem solid var(--c-n-70); }
+.component-overview .component-status, .component-overview .component-description { color: var(--c-n-80); }
+.component-overview .component-description { display: block; }
+.component-overview .component-visually-hidden { position: absolute; inline-size: 0.0625rem; block-size: 0.0625rem; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

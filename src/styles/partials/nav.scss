@@ -129,7 +129,9 @@
 	}
 
 	.menu-item[aria-current="page"]>&,
-	.menu-item.active>& {
+	.menu-item.active>&,
+	// PREVIEW: the component pages' entry, which Pattern Dump's navigation can't mark current (an href entry).
+	body:has(.component-layout, .component-overview) .menu-item>&[href="/components/"] {
 		background-color: dt.$c-p2-00;
 		color: white;
 
