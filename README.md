@@ -22,7 +22,7 @@ Node 24. Pattern Dump is pinned at an exact version in `package.json`.
 | Folder | |
 |---|---|
 | `src/patterns/layouts/` | `page`, `listing`, `home`, `supporters`: the layouts a page names with `layout:` |
-| `src/patterns/partials/` | `base` (the frame), `header`, `nav`, `head` |
+| `src/patterns/partials/` | `document` (the frame), `header`, `nav`, `head` |
 | `src/patterns/components/` | `cover`, `figure`, `supporter`, `supporters`, `list-card` |
 | `src/patterns/views/` | `list`: how a folder's listing shows its pages |
 | `src/styles/` | the Sass, one file per component; `document/` is the base layer every page shares |
