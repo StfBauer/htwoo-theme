@@ -173,6 +173,11 @@ span.menu-link{
 		display: block;
 	}
 
+	// The animated icon isn't shown; the text label is the toggle.
+	.menu-toggle-icon {
+		display: none;
+	}
+
 	&.is-active {
 		transform: rotateX(180deg);
 	}
